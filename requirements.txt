@@ -1,0 +1,25 @@
+# Core scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Progress bars and utilities
+tqdm>=4.65.0
+
+# Parallel processing
+joblib>=1.2.0
+
+# Testing
+pytest>=7.3.0
+pytest-cov>=4.1.0
+
+# Jupyter notebooks
+jupyter>=1.0.0
+ipykernel>=6.23.0
+
+# Optional dependencies (uncomment if needed)
+# qutip>=4.7.0
+# kwant>=1.4.0
